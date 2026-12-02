@@ -110,30 +110,44 @@ public class Main {
 
     public static void zodiacSign(int month, int day) {
         // Zodiac sign validation logic
+        String signs[] = {
+            "Aquarius",
+            "Pisces",
+            "Aries",
+            "Taurus",
+            "Gemini",
+            "Cancer",
+            "Leo",
+            "Virgo",
+            "Libra",
+            "Scorpius",
+            "Sagittarius",
+            "Capricornus",
+        };
         if ((month == 1 && day >= 20) || (month == 2 && day <= 18)) {
-            System.out.println("          You're an Aquarius!");
+            System.out.println("          You're an " + signs[0] + "!");
         } else if ((month == 2 && day >= 19) || (month == 3 && day <= 20)) {
-            System.out.println("          You're a Pisces!");
+            System.out.println("          You're a " + signs[1] + "!");
         } else if ((month == 3 && day >= 21) || (month == 4 && day <= 19)) {
-            System.out.println("          You're an Aries!");
+            System.out.println("          You're an " + signs[2] + "!");
         } else if ((month == 4 && day >= 20) || (month == 5 && day <= 20)) {
-            System.out.println("          You're a Taurus!");
+            System.out.println("          You're a " + signs[3] + "!");
         } else if ((month == 5 && day >= 21) || (month == 6 && day <= 21)) {
-            System.out.println("          You're a Gemini!");
+            System.out.println("          You're a " + signs[4] + "!");
         } else if ((month == 6 && day >= 22) || (month == 7 && day <= 22)) {
-            System.out.println("          You're a Cancer!");
+            System.out.println("          You're a " + signs[5] + "!");
         } else if ((month == 7 && day >= 23) || (month == 8 && day <= 22)) {
-            System.out.println("          You're a Leo!");
+            System.out.println("          You're a " + signs[6] + "!");
         } else if ((month == 8 && day >= 23) || (month == 9 && day <= 22)) {
-            System.out.println("          You're a Virgo!");
+            System.out.println("          You're a " + signs[7] + "!");
         } else if ((month == 9 && day >= 23) || (month == 10 && day <= 23)) {
-            System.out.println("          You're a Libra!");
+            System.out.println("          You're a " + signs[8] + "!");
         } else if ((month == 10 && day >= 24) || (month == 11 && day <= 21)) {
-            System.out.println("          You're a Scorpius!");
+            System.out.println("          You're a " + signs[9] + "!");
         } else if ((month == 11 && day >= 22) || (month == 12 && day <= 21)) {
-            System.out.println("         You're a Sagittarius!");
+            System.out.println("         You're a " + signs[10] + "!");
         } else if ((month == 12 && day >= 22) || (month == 1 && day <= 19)) {
-            System.out.println("         You're a Capricornus!");
+            System.out.println("         You're a " + signs[11] + "!");
         } else {
             System.out.println("    What's your sign? The Singularity?");
         }
